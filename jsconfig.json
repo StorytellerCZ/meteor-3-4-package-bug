@@ -9,21 +9,20 @@
         "./*"
       ],
       "meteor/mongo": [
-        "/home/storyteller/.meteor/packages/mongo/2.2.0-beta340.12/web.browser/local_collection_driver.js",
-        "/home/storyteller/.meteor/packages/mongo/2.2.0-beta340.12/web.browser/collection/collection_extensions.js",
-        "/home/storyteller/.meteor/packages/mongo/2.2.0-beta340.12/web.browser/collection/collection.js",
-        "/home/storyteller/.meteor/packages/mongo/2.2.0-beta340.12/web.browser/asynchronous_cursor.js",
-        "/home/storyteller/.meteor/packages/mongo/2.2.0-beta340.12/web.browser/doc_fetcher.js",
-        "/home/storyteller/.meteor/packages/mongo/2.2.0-beta340.12/web.browser/mongo_common.js",
-        "/home/storyteller/.meteor/packages/mongo/2.2.0-beta340.12/web.browser/mongo_connection.js",
-        "/home/storyteller/.meteor/packages/mongo/2.2.0-beta340.12/web.browser/mongo_driver.js",
-        "/home/storyteller/.meteor/packages/mongo/2.2.0-beta340.12/web.browser/mongo_utils.js",
-        "/home/storyteller/.meteor/packages/mongo/2.2.0-beta340.12/web.browser/oplog_observe_driver.js",
-        "/home/storyteller/.meteor/packages/mongo/2.2.0-beta340.12/web.browser/collection/collection_utils.js",
-        "/home/storyteller/.meteor/packages/mongo/2.2.0-beta340.12/web.browser/collection/methods_async.js",
-        "/home/storyteller/.meteor/packages/mongo/2.2.0-beta340.12/web.browser/collection/methods_index.js",
-        "/home/storyteller/.meteor/packages/mongo/2.2.0-beta340.12/web.browser/collection/methods_replication.js",
-        "/home/storyteller/.meteor/packages/mongo/2.2.0-beta340.12/web.browser/collection/methods_sync.js"
+        "/home/storyteller/.meteor/packages/mongo/2.1.4/web.browser/local_collection_driver.js",
+        "/home/storyteller/.meteor/packages/mongo/2.1.4/web.browser/collection/collection.js",
+        "/home/storyteller/.meteor/packages/mongo/2.1.4/web.browser/asynchronous_cursor.js",
+        "/home/storyteller/.meteor/packages/mongo/2.1.4/web.browser/doc_fetcher.js",
+        "/home/storyteller/.meteor/packages/mongo/2.1.4/web.browser/mongo_common.js",
+        "/home/storyteller/.meteor/packages/mongo/2.1.4/web.browser/mongo_connection.js",
+        "/home/storyteller/.meteor/packages/mongo/2.1.4/web.browser/mongo_driver.js",
+        "/home/storyteller/.meteor/packages/mongo/2.1.4/web.browser/mongo_utils.js",
+        "/home/storyteller/.meteor/packages/mongo/2.1.4/web.browser/oplog_observe_driver.js",
+        "/home/storyteller/.meteor/packages/mongo/2.1.4/web.browser/collection/collection_utils.js",
+        "/home/storyteller/.meteor/packages/mongo/2.1.4/web.browser/collection/methods_async.js",
+        "/home/storyteller/.meteor/packages/mongo/2.1.4/web.browser/collection/methods_index.js",
+        "/home/storyteller/.meteor/packages/mongo/2.1.4/web.browser/collection/methods_replication.js",
+        "/home/storyteller/.meteor/packages/mongo/2.1.4/web.browser/collection/methods_sync.js"
       ],
       "meteor/reactive-var": [
         "/home/storyteller/.meteor/packages/reactive-var/1.0.13/web.browser/reactive-var.js"
@@ -36,11 +35,11 @@
         "/home/storyteller/.meteor/packages/es5-shim/4.8.1/web.browser/import_globals.js"
       ],
       "meteor/ecmascript": [
-        "/home/storyteller/.meteor/packages/ecmascript/0.17.0-beta340.12/web.browser/ecmascript.js"
+        "/home/storyteller/.meteor/packages/ecmascript/0.16.13/web.browser/ecmascript.js"
       ],
       "meteor/shell-server": [
-        "/home/storyteller/.meteor/packages/shell-server/0.7.0-beta340.12/web.browser/main.js",
-        "/home/storyteller/.meteor/packages/shell-server/0.7.0-beta340.12/web.browser/shell-server.js"
+        "/home/storyteller/.meteor/packages/shell-server/0.6.2/web.browser/main.js",
+        "/home/storyteller/.meteor/packages/shell-server/0.6.2/web.browser/shell-server.js"
       ],
       "meteor/hot-module-replacement": [
         "/home/storyteller/.meteor/packages/hot-module-replacement/0.5.4/web.browser/hot-api.js",
@@ -59,6 +58,13 @@
         "/home/storyteller/.meteor/packages/rspack/1.0.0-beta340.12/web.browser/lib/constants.js",
         "/home/storyteller/.meteor/packages/rspack/1.0.0-beta340.12/web.browser/lib/dependencies.js",
         "/home/storyteller/.meteor/packages/rspack/1.0.0-beta340.12/web.browser/lib/processes.js"
+      ],
+      "meteor/lu-intl": [
+        "packages/intl/index.ts"
+      ],
+      "meteor/reactive-dict": [
+        "/home/storyteller/.meteor/packages/reactive-dict/1.3.2/web.browser/migration.js",
+        "/home/storyteller/.meteor/packages/reactive-dict/1.3.2/web.browser/reactive-dict.js"
       ]
     }
   },

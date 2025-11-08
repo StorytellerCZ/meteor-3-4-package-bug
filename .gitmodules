@@ -1,0 +1,3 @@
+[submodule "packages/intl"]
+	path = packages/intl
+	url = https://github.com/LiteraryUniverse/intl-web.git
