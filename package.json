@@ -1,0 +1,31 @@
+{
+  "name": "meteor-3-4-package-bug",
+  "private": true,
+  "scripts": {
+    "start": "meteor run",
+    "test": "meteor test --once --driver-package meteortesting:mocha",
+    "test-app": "TEST_WATCH=1 meteor test --full-app --driver-package meteortesting:mocha",
+    "visualize": "meteor --production --extra-packages bundle-visualizer"
+  },
+  "dependencies": {
+    "@babel/runtime": "^7.28.4",
+    "@swc/helpers": "^0.5.17",
+    "meteor-node-stubs": "^1.2.24",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "react-intl": "^7.1.14"
+  },
+  "devDependencies": {
+    "@swc/plugin-formatjs": "7.0.0",
+    "@swc/plugin-styled-components": "10.0.0",
+    "typescript": "5.9.3"
+  },
+  "meteor": {
+    "mainModule": {
+      "client": "client/main.jsx",
+      "server": "server/main.js"
+    },
+    "testModule": "tests/main.js",
+    "modern": true
+  }
+}
